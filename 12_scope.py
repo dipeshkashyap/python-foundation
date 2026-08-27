@@ -18,4 +18,4 @@ def greet():
 greet()
 
 print(x)
-print(X)
+print(X) # NameError: name 'X' is not defined. Did you mean: 'x'?
